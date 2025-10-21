@@ -4,8 +4,7 @@ import json
 # --- Key and URLs ---
 PINATA_JWT = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySW5mb3JtYXRpb24iOnsiaWQiOiJkNjdiYzdjYi05MTE0LTQ5YzgtYWI0Yy04ZGVlZWMxMjE3ODUiLCJlbWFpbCI6Imx1eWFuZ3RAc2Vhcy51cGVubi5lZHUiLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwicGluX3BvbGljeSI6eyJyZWdpb25zIjpbeyJkZXNpcmVkUmVwbGljYXRpb25Db3VudCI6MSwiaWQiOiJGUkExIn0seyJkZXNpcmVkUmVwbGljYXRpb25Db3VudCI6MSwiaWQiOiJOWUMxIn1dLCJ2ZXJzaW9uIjoxfSwibWZhX2VuYWJsZWQiOmZhbHNlLCJzdGF0dXMiOiJBQ1RJVkUifSwiYXV0aGVudGljYXRpb25UeXBlIjoic2NvcGVkS2V5Iiwic2NvcGVkS2V5S2V5IjoiOTU1ZmNkOTRiMDU1YzJhNDlmNzMiLCJzY29wZWRLZXlTZWNyZXQiOiJmMzUxNjQ0NTkzZTAxZDdjYWUwY2UxMDMxMjY5ZjAyNDM3ZWU3ZDA3ZTFlNmMxZWJjZTliYzgxMmZmMDE3Yzg1IiwiZXhwIjoxNzkyNTUwMzQyfQ.z4A-AADdQAes2KKQH6u6pKLpAJ-gmFfkZ2taa_rjRCs"
 PINATA_PIN_URL = "https://api.pinata.cloud/pinning/pinJSONToIPFS"
-PUBLIC_GATEWAY_URL = "https://ipfs.io/ipfs/"
-
+PUBLIC_GATEWAY_URL = "https://gateway.pinata.cloud/ipfs/"
 
 def pin_to_ipfs(data):
   assert isinstance(data,dict), f"Error pin_to_ipfs expects a dictionary"
